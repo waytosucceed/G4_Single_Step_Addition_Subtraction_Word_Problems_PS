@@ -1,0 +1,162 @@
+{
+  "heading": "G4_Single step Addition and Subtraction Word Problems",
+  "topics": [
+    {
+        "heading": "Single step Addition and Subtraction Word Problems",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["At the fundraiser stall, 84 cupcakes were placed on a tray in the morning. After the first sale, 29 cupcakes were left on the tray.<br>How many cupcakes were sold?<br>Fill in the blank.<br>84 - ______ = 29"],
+    "input": [""],
+    "answer":["55"]
+  },
+  {
+    "questionNo": 2,
+    "question": ["At the fundraiser stall, Oliver counted $720 collected from sales. Charlotte had already counted $460. How much money has not been counted yet?<br>Fill in the blank.<br>$720 - $460 = $______"],
+    "input": [""],
+    "answer": ["260"]
+  },
+  {
+    "questionNo": 3,
+    "question": ["At the fundraiser stall, Oliver counted 48 stickers on the table.<br>Later, 32 more stickers were added to the stall supplies.<br>Charlotte says that the total number of stickers will be 80.<br>Is Charlotte’s statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["At the fundraiser stall, there were 75 cupcakes on a tray.<br>Later, 18 more cupcakes were brought from the bakery.<br>Oliver says that the total number of cupcakes will be 103.<br><br>Is Oliver’s statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["At the fundraiser stall, there were 46 students waiting in line to buy snacks.<br> Later, 17 more students joined the line.<br>Oliver says the total number of students is 63.<br>Charlotte says the total number of students is 29.<br>Who is correct?"],
+    "options": [
+      { "text": "Oliver" },
+      { "text": "Charlotte" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["At the fundraiser stall, there were 92 juice bottles in the cooler.<br>During the break, 28 bottles were sold.<br><br>Oliver says that 120 bottles remain.<br>Charlotte says that 64 bottles remain.<br>Who is correct?"],
+    "options": [
+      { "text": "Oliver" },
+      { "text": "Charlotte" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["At the fundraiser stall, Oliver prepared 68 snack packs in the morning.<br>Later, 24 more snack packs were prepared.<br>How many snack packs are there now?"],
+    "options": [
+      { "text": "38" },
+      { "text": "92" },
+      { "text": "34" },
+      { "text": "44" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["At the fundraiser stall, Charlotte placed 35 posters near the stall table.<br>Later, 19 more posters were brought from the school office.<br>How many posters are there now?"],
+    "options": [
+      { "text": "16" },
+      { "text": "44" },
+      { "text": "54" },
+      { "text": "64" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["At the fundraiser stall, there were 84 cupcakes on the tray.<br>Later, more cupcakes were added.<br>Which number cannot be the new total?"],
+    "options": [
+      { "text": "90" },
+      { "text": "100" },
+      { "text": "85" },
+      { "text": "72" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["At the fundraiser stall, there were 50 juice bottles in the cooler. Later, new bottles were delivered.<br>Which number cannot be the total number of bottles now?"],
+    "options": [
+      { "text": "58" },
+      { "text": "73" },
+      { "text": "42" },
+      { "text": "51" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": ["At the fundraiser stall, Oliver counted 96 cupcakes on a tray.<br>During the sale, 28 cupcakes were sold.<br>There were also 15 posters placed near the stall.<br>How many cupcakes remain on the tray?"],
+    "options": [
+      { "text": "68" },
+      { "text": "124" },
+      { "text": "81" },
+      { "text": "43" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["At the fundraiser stall, there were 72 students waiting in line.<br>Later, 19 students left the line.<br>The stall had 6 colourful banners hanging above it.<br>How many students are still waiting in line?"],
+    "options": [
+      { "text": "47" },
+      { "text": "53" },
+      { "text": "66" },
+      { "text": "91" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["At the fundraiser stall, there were 45 chairs arranged for visitors.<br>Later, 18 chairs were taken away to set up another stall.<br>There were also 3 colourful banners hanging above the stall.<br>How many chairs are left at the stall?"],
+    "options": [
+      { "text": "27" },
+      { "text": "30" },
+      { "text": "42" },
+      { "text": "63" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["At the fundraiser stall, there were 60 juice bottles in the cooler.<br>Later, some bottles were sold, and new bottles were delivered.<br><br>Which statement must be true?"],
+    "options": [
+      { "text": "The final number is 0" },
+      { "text": "The final number is exactly 60" },
+      { "text": "The final number depends on how many were added" },
+      { "text": "The final number is always less than 60" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["At the fundraiser stall, there were 40 markers used for writing price signs.<br>Later, some markers were lost, and new markers were brought to the stall.<br>Which statement is always correct?"],
+    "options": [
+      { "text": "The final number is less than 40" },
+      { "text": "The final number is greater than 40" },
+      { "text": "The final number could be more or less than 40" },
+      { "text": "The final number is zero" }
+    ],
+    "answer": 2
+  }
+]
+
+      }
+  ]
+}
